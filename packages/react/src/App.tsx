@@ -92,6 +92,14 @@ export const App = () => {
           </div>
           <div className="column">
             <p className="title">Doing</p>
+
+            <ul>
+              {tasks
+                ?.filter((task) => task.status == "DOING")
+                .map((task) => (
+                  <li key={task.id}>{task.name}</li>
+                ))}
+            </ul>
           </div>
           <div className="column">
             <p className="title">Done</p>

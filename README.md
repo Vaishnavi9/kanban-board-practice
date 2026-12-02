@@ -26,12 +26,13 @@ npm run build --workspace react-task
 - Initial data contains two Todo tasks and one Doing task.
 - The Todo list filters tasks by status and renders stable task IDs as keys.
 - Clicking a Todo task updates its status to Doing using an immutable state update.
-- Doing and Done currently have headings only. A moved task disappears from Todo but is not yet rendered in Doing.
+- The Doing column renders tasks with Doing status, including tasks moved from Todo.
+- The Done column currently has a heading only.
 - Initial fetching uses an empty effect dependency array to avoid repeatedly replacing local changes.
 
 ## Remaining work
 
-- Render the Doing and Done task lists.
+- Render the Done task list.
 - Implement Doing-to-Done movement and keep Done tasks non-interactive.
 - Start all three tasks in Todo to match the exercise requirement.
 - Use keyboard-accessible task controls.
